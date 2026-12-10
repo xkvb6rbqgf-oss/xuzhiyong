@@ -1,0 +1,117 @@
+/* ============================================================
+   tokens.css —— 设计令牌层
+   方向：杂志编辑风（Editorial），暖调纸面明色主题
+   配色比例：纸面 60% / 墨色与规则线 30% / 朱砂强调 10%
+   ============================================================ */
+
+@font-face {
+  font-family: "Noto Serif SC";
+  src: url("../fonts/noto-serif-sc-900.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("../fonts/noto-sans-sc-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("../fonts/noto-sans-sc-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../fonts/jetbrains-mono-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---- 语义颜色 ---- */
+  --color-bg: #f4f0e8;           /* 暖调纸面，非纯白 */
+  --color-surface: #ebe5d9;      /* 次级表面 */
+  --color-surface-deep: #e2dacb; /* 压深表面，用于悬停擦除 */
+  --color-ink: #16130f;          /* 暖调近黑，非纯 #000 */
+  --color-ink-soft: #3d3831;     /* 次级文字 */
+  --color-muted: #6b645a;        /* 辅助文字，对纸面对比度 5.6:1 */
+  --color-accent: #c2381d;       /* 朱砂，仅用于关键动作与编号 */
+  --color-accent-deep: #9c2b15;
+  --color-rule: rgba(22, 19, 15, 0.16);   /* 发丝规则线 */
+  --color-rule-strong: rgba(22, 19, 15, 0.42);
+  --color-paper-edge: rgba(22, 19, 15, 0.06);
+
+  /* ---- 字体家族 ---- */
+  --font-display: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-latin: "Fraunces", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", monospace;
+
+  /* ---- 模块化字阶（1.25 比例） ---- */
+  --text-xs: 0.78rem;     /* 12.5px 标签 */
+  --text-sm: 0.875rem;    /* 14px   次要信息 */
+  --text-base: 1rem;      /* 16px   正文 */
+  --text-md: 1.25rem;     /* 20px   导语 */
+  --text-lg: 1.563rem;    /* 25px   小标题 */
+  --text-xl: 1.953rem;    /* 31px   区块标题 */
+  --text-2xl: 2.441rem;   /* 39px   */
+  --text-3xl: 3.052rem;   /* 49px   */
+  --text-hero: clamp(3.4rem, 11.5vw, 9.5rem);  /* 首屏巨字 */
+
+  /* ---- 间距梯度 ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+  --space-7: 96px;
+  --space-8: 144px;
+
+  /* ---- 版心 ---- */
+  --measure: 34em;        /* 中文正文约 34 字/行 */
+  --gutter: clamp(20px, 5vw, 72px);
+  --page-max: 1360px;
+
+  /* ---- 圆角：编辑风用极小圆角 ---- */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+
+  /* ---- 阴影：带环境色而非纯黑 ---- */
+  --shadow-1: 0 2px 6px rgba(60, 44, 22, 0.10);
+  --shadow-2: 0 8px 24px rgba(60, 44, 22, 0.14);
+  --shadow-3: 0 24px 56px rgba(60, 44, 22, 0.20);
+
+  /* ---- 动效 ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur-base: 320ms;
+  --dur-slow: 640ms;
+  --dur-scene: 820ms;
+}
